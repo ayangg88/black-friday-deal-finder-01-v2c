@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealWall — Black Friday Deal Finder 2026</title>
+<meta name="description" content="DealWall: a category-first Black Friday bazaar. 46 real deals, checked 28 Nov 2026, with sale price, usual price, discount and a verdict on whether each one is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand">
+      <span class="logo">DEAL<b>WALL</b></span>
+      <span class="tagline">Black Friday 2026 — every deal checked, nothing guessed.</span>
+    </div>
+    <div class="stats">
+      <span class="stat"><b id="stat-deals">46</b> verified deals</span>
+      <span class="stat"><b id="stat-low">8</b> new lows</span>
+      <span class="stat"><b id="stat-best">−74%</b> deepest cut</span>
+      <span class="stat"><b id="stat-save">$0</b> combined saving</span>
+    </div>
+    <p class="checked-line" id="checked-line">All prices checked 28 Nov 2026, 07:30 WIB.</p>
+  </div>
+</header>
+
+<main>
+  <h2 class="section-title">Shop by aisle</h2>
+  <p class="section-sub">Tap a tile to filter the wall. Each tile shows its best discount and how many deals it holds.</p>
+  <div class="tiles" id="tiles"></div>
+
+  <div class="ending-head">
+    <h2 class="section-title" id="ending-title">Ending soon — sale ends Nov 28</h2>
+    <span class="ending-count" id="ending-count"></span>
+  </div>
+  <p class="section-sub">Best Buy doorbusters and the Kohl's sale end tonight, Saturday 28 November. These go first.</p>
+  <div class="ending-strip" id="ending-strip"></div>
+
+  <div class="controls">
+    <input type="search" id="search" placeholder="Search a product, store or category…" aria-label="Search deals">
+    <select id="store-filter" aria-label="Filter by store"></select>
+    <select id="off-filter" aria-label="Filter by discount"></select>
+    <select id="sort-filter" aria-label="Sort deals"></select>
+    <button class="view-all" id="view-all-btn" style="display:none">Show all deals</button>
+  </div>
+  <p class="result-line" id="result-line"></p>
+
+  <div class="wall" id="wall"></div>
+
+  <section class="how">
+    <h2>How to read this wall</h2>
+    <ol>
+      <li><b>NEW LOW</b> — the lowest price we have seen for this product. <b>STRONG DEAL</b> — a deep, genuine cut. <b>ROUTINE CUT</b> — a real discount, but a modest one.</li>
+      <li>Every card shows the sale price, the usual price, the saving, when it was checked and where we saw it. The discount always equals (usual − sale) ÷ usual.</li>
+      <li>Where the same product sells at two or more stores, the card compares them so you can see the cheapest one at a glance.</li>
+      <li>Prices move fast on Black Friday weekend. If a link shows a different price, the store has changed it since our check — the check time on each card tells you when we last saw it.</li>
+    </ol>
+    <p>DealWall is an independent roundup. Store names are used only to say where a deal is sold; this page is not affiliated with any retailer.</p>
+  </section>
+</main>
+
+<footer>
+  <p>DealWall — built for the make.fun Black Friday deal finder bounty. Prices checked 28 Nov 2026 against live retailer pages and reputable deal roundups (The Shortcut, CNN Underscored, 9to5Toys, Target, Best Buy, Walmart, Kohl's). Sale windows: Best Buy doorbusters and Kohl's end Nov 28; Walmart and Target end Nov 29; Amazon runs through Cyber Monday, Nov 30.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
